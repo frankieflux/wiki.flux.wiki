@@ -1,0 +1,1 @@
+We embed ourselves in organisations for 3-6-9 months.
