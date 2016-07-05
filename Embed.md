@@ -1,4 +1,4 @@
-We embed ourselves in organisations for 3-6-9 months.
+We embed ourselves in organisations for 3-6-9 months. By working alongside a core team of leaders and makers, we help the organisation to change and evolve.
 
 #Our Evolving Process
 ##1. Identify Receptive People
